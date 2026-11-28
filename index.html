@@ -1417,10 +1417,18 @@
         font-size: 0.58rem;
       }
       .page-header {
-        padding: 3rem 1rem 2rem;
+        padding: 1.5rem 1rem 1.25rem;
+      }
+      .page-header .label {
+        margin-bottom: 0.35rem;
       }
       .page-header h2 {
         font-size: clamp(1.8rem, 7vw, 3rem);
+      }
+      .page-header p {
+        margin-top: 0.5rem;
+        font-size: 0.88rem;
+        line-height: 1.5;
       }
       .bg-mosaic {
         grid-template-columns: 1fr 1fr;
@@ -2245,6 +2253,16 @@
 
     <div class="faq-item">
       <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+        Where should I stay?
+        <span class="faq-chevron">▾</span>
+      </button>
+      <div class="faq-answer">
+        <p>Check our <a href="#travel" onclick="showSection('travel'); return false;" style="color:var(--sage-d); font-weight:700;">Travel page</a>. It lists nearby hotels with live prices for the wedding weekend, sorted cheapest first. Late March is busy in Arizona, so we recommend booking a free-cancellation rate early.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
         When is the RSVP deadline?
         <span class="faq-chevron">▾</span>
       </button>
@@ -2374,8 +2392,7 @@
 
     <div class="rsvp-family-note">
       <h3>Your Whole Family Is Invited! 💕</h3>
-      <p>Spouses, significant others, and kids are all welcome — and we would truly love to have them there with you.</p>
-      <p>In our excitement to get the invitations out, some of them accidentally left key people off the envelopes. Please know that <strong>your invitation includes your immediate family</strong> — so when you RSVP below, count everyone you're bringing!</p>
+      <p><strong>Your invitation includes your immediate family</strong>, spouses, partners and kids, even if their names didn't make it onto the envelope. When you RSVP below, count everyone you're bringing!</p>
     </div>
 
     <!-- RSVP form — submits to Google Apps Script (Sheet + email notifications) -->
