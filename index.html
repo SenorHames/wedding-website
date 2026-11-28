@@ -917,6 +917,11 @@
       .fund-btn { text-align: center; }
     }
 
+    /* Fund card with payment buttons always visible (no tap-to-expand) */
+    .registry-card--open { cursor: default; user-select: auto; }
+    .registry-card--open:hover { transform: none; box-shadow: none; }
+    .registry-card--open .fund-intro { margin: 1rem 0 1.25rem; }
+
     /* ===================== FAQ ===================== */
     .faq-container {
       max-width: 720px;
@@ -2177,14 +2182,10 @@
 
       <!-- Honeymoon Fund (top, centered) -->
       <div class="registry-fund-wrap">
-        <div class="registry-card registry-card--fund" onclick="toggleFund()" role="button" tabindex="0" aria-expanded="false" aria-controls="fundPanel" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleFund();}">
+        <div class="registry-card registry-card--fund registry-card--open">
           <div class="registry-icon">✈️</div>
           <h3>Honeymoon Fund</h3>
           <p>Help us start our adventure together</p>
-          <div class="arrow fund-toggle-label">Contribute ▾</div>
-        </div>
-        <!-- Payment options — expand in-flow, pushing stores down -->
-        <div class="fund-panel" id="fundPanel">
           <p class="fund-intro">Every little bit gets us closer to somewhere beautiful. Thank you! 💕</p>
           <div class="fund-buttons">
             <a href="https://venmo.com/u/SenorJPH" target="_blank" rel="noopener noreferrer" class="fund-btn fund-btn--venmo">Venmo</a>
