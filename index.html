@@ -2120,6 +2120,14 @@
         <div class="tv-price"><span class="tv-amt"></span><span class="tv-src"></span></div>
         <div class="tv-act"><a class="tv-book" href="https://www.globalambassadorhotel.com/" target="_blank" rel="noopener noreferrer">Hotel site</a><a class="tv-call" href="tel:+14808002211" aria-label="Call The Global Ambassador">Call</a></div>
       </li>
+      <li class="tv-hotel" data-hotel="bw_gilbert" data-mi="1.9" data-ord="11" data-book="bw:mesa/best-western-plus-gilbert-mesa/03182">
+        <div class="tv-info">
+          <a class="tv-name" href="https://www.bestwestern.com/en_US/book/hotel-details.03182.html" target="_blank" rel="noopener noreferrer">Best Western Plus Gilbert/Mesa</a>
+          <p class="tv-sub">Mesa · ~10 min · Budget · Free breakfast</p>
+        </div>
+        <div class="tv-price"><span class="tv-amt"></span><span class="tv-src"></span></div>
+        <div class="tv-act"><a class="tv-book" href="https://www.bestwestern.com/en-us/book/hotel-rooms/mesa/best-western-plus-gilbert-mesa/03182?checkIn=2027-03-26&amp;checkOut=2027-03-28&amp;numberOfAdults=2&amp;numberOfRooms=1" target="_blank" rel="noopener noreferrer">See rooms</a><a class="tv-call" href="tel:+14805888428" aria-label="Call Best Western Plus Gilbert/Mesa">Call</a></div>
+      </li>
     </ul>
 
     <details class="tv-more">
@@ -3146,6 +3154,10 @@
           '&qCiD=' + a[2] + '&qCiMy=' + pad(+a[1] - 1) + a[0] +
           '&qCoD=' + b[2] + '&qCoMy=' + pad(+b[1] - 1) + b[0] +
           '&qRtP=6CBARC&qSHBrC=' + p[2] + '&qDest=Gilbert,%20AZ,%20US';
+      }
+      if (p[0] === 'bw') {
+        return 'https://www.bestwestern.com/en-us/book/hotel-rooms/' + p[1] +
+          '?checkIn=' + ci + '&checkOut=' + co + '&numberOfAdults=2&numberOfRooms=1';
       }
       return null;
     }
