@@ -28,6 +28,7 @@ HOTELS = {
     'staybridge':  'g31230-d15527258',  # Staybridge Suites Phoenix East - Gilbert
     'ri_gilbert':  'g31230-d3953850',   # Residence Inn Phoenix Gilbert
     'ri_mesaeast': 'g31281-d15530736',  # Residence Inn Phoenix Mesa East
+    'bw_gilbert':  'g31281-d73601',     # Best Western Plus Gilbert/Mesa
 }
 
 # Stay options shown as buttons on the page
