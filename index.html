@@ -1603,6 +1603,154 @@
       .attend-buttons { grid-template-columns: 1fr; }
     }
 
+
+    /* ===================== TRAVEL v2 (live hotel prices) ===================== */
+    .tv-facts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+      margin-bottom: 2.25rem;
+    }
+    .tv-fact {
+      display: flex;
+      gap: 0.75rem;
+      align-items: flex-start;
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 0.9rem 1rem;
+    }
+    .tv-ico { font-size: 1.2rem; line-height: 1.4; }
+    .tv-fact h3 {
+      font-size: 1.15rem;
+      color: var(--brown);
+      line-height: 1.2;
+      margin-bottom: 0.15rem;
+    }
+    .tv-fact p { font-size: 0.83rem; color: var(--text-l); line-height: 1.55; }
+    .tv-fact a { color: var(--sage-d); text-decoration: none; font-weight: 700; }
+    .tv-fact a:hover { text-decoration: underline; }
+
+    .tv-intro { font-size: 0.88rem; color: var(--text-l); margin-bottom: 1rem; line-height: 1.6; }
+
+    .tv-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      justify-content: space-between;
+      margin-bottom: 0.5rem;
+    }
+    .tv-seg {
+      display: inline-flex;
+      border: 1px solid var(--sage);
+      background: #fff;
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .tv-opt {
+      font: inherit;
+      font-size: 0.78rem;
+      letter-spacing: 0.02em;
+      color: var(--sage-d);
+      background: transparent;
+      border: 0;
+      border-radius: 999px;
+      padding: 0.5rem 0.85rem;
+      min-height: 36px;
+      cursor: pointer;
+      white-space: nowrap;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .tv-opt.is-on { background: var(--sage); color: #fff; font-weight: 700; }
+    .tv-opt:focus-visible { outline: 2px solid var(--rose); outline-offset: 2px; }
+
+    .tv-meta { font-size: 0.72rem; color: var(--text-l); margin-bottom: 0.9rem; }
+
+    .tv-list { list-style: none; margin: 0; padding: 0; }
+    .tv-hotel {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      grid-template-areas: "info price" "act act";
+      gap: 0.55rem 1rem;
+      align-items: center;
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 0.9rem 1rem;
+      margin-bottom: 0.6rem;
+    }
+    .tv-info { grid-area: info; min-width: 0; }
+    .tv-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--brown);
+      text-decoration: none;
+      line-height: 1.2;
+    }
+    .tv-name:hover { color: var(--sage-d); text-decoration: underline; }
+    .tv-sub { font-size: 0.78rem; color: var(--text-l); margin-top: 0.2rem; }
+    .tv-pick, .tv-venue {
+      display: inline-block;
+      font-size: 0.6rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.1rem 0.45rem;
+      margin-right: 0.25rem;
+      vertical-align: 1px;
+    }
+    .tv-pick  { background: var(--rose); color: #fff; }
+    .tv-venue { background: var(--sage-l); color: var(--sage-d); }
+
+    .tv-price { grid-area: price; text-align: right; line-height: 1.15; }
+    .tv-amt { display: block; font-size: 1.35rem; font-weight: 700; color: var(--sage-d); }
+    .tv-amt small { font-size: 0.7rem; font-weight: 400; color: var(--text-l); }
+    .tv-src { display: block; font-size: 0.65rem; color: var(--text-l); max-width: 9rem; }
+
+    .tv-act { grid-area: act; display: flex; gap: 0.5rem; }
+    .tv-book, .tv-call {
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      text-align: center;
+      padding: 0.55rem 0.9rem;
+      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .tv-book { flex: 1; background: var(--sage); color: #fff; font-weight: 700; }
+    .tv-book:hover { background: var(--sage-d); }
+    .tv-call { border: 1px solid var(--sage); color: var(--sage-d); }
+    .tv-call:hover { background: var(--sage-l); }
+
+    .tv-more {
+      background: #fff;
+      border: 1px solid var(--border);
+      margin-top: 1rem;
+    }
+    .tv-more summary {
+      cursor: pointer;
+      padding: 0.9rem 1rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--brown);
+      list-style: none;
+    }
+    .tv-more summary::-webkit-details-marker { display: none; }
+    .tv-more summary::after { content: '+'; float: right; color: var(--sage-d); }
+    .tv-more[open] summary::after { content: '−'; }
+    .tv-more ul { margin: 0; padding: 0 1rem 1rem 2.1rem; }
+    .tv-more li { font-size: 0.85rem; color: var(--text-l); line-height: 1.6; margin-bottom: 0.4rem; }
+    .tv-more .map-embed { margin: 0; border: 0; border-top: 1px solid var(--border); display: block; }
+
+    @media (max-width: 600px) {
+      .tv-facts { grid-template-columns: 1fr; gap: 0.5rem; }
+      .tv-controls { flex-direction: column; align-items: stretch; }
+      .tv-seg { display: flex; }
+      .tv-opt { flex: 1; padding: 0.5rem 0.4rem; }
+      .tv-amt { font-size: 1.2rem; }
+    }
   </style>
   <script type="application/ld+json">
   {
@@ -1849,157 +1997,146 @@
 
   <div class="travel-container">
 
-    <div class="travel-grid">
-      <div class="travel-card">
-        <div class="icon">✈️</div>
-        <h3>Nearest Airport</h3>
-        <p>
-          <strong>Phoenix Sky Harbor International (PHX)</strong><br>
-          Approximately 20 minutes from the venue.<br><br>
-          <strong>Phoenix-Mesa Gateway (AZA)</strong><br>
-          Only 10 minutes away — served by Allegiant and Sun Country.
-        </p>
+    <!-- Quick facts: compact 2x2 -->
+    <div class="tv-facts">
+      <div class="tv-fact">
+        <span class="tv-ico" aria-hidden="true">✈️</span>
+        <div><h3>Fly Into</h3>
+          <p><strong>Phoenix Sky Harbor (PHX)</strong> · ~20 min<br><strong>Mesa Gateway (AZA)</strong> · ~20 min</p></div>
       </div>
-
-      <div class="travel-card">
-        <div class="icon">📍</div>
-        <h3>Venue Address</h3>
-        <p>
-          Garden Tuscana Reception Hall<br>
-          1940 E Main St<br>
-          Mesa, AZ 85203<br><br>
-          <a href="https://maps.google.com/?q=1940+E+Main+St+Mesa+AZ+85203" target="_blank" rel="noopener noreferrer">Open in Google Maps →</a><br>
-          <a href="https://maps.apple.com/?q=Garden+Tuscana&address=1940+E+Main+St,Mesa,AZ+85203" target="_blank" rel="noopener noreferrer">Open in Apple Maps →</a>
-        </p>
+      <div class="tv-fact">
+        <span class="tv-ico" aria-hidden="true">📍</span>
+        <div><h3>Venue</h3>
+          <p>Garden Tuscana · 1940 E Main St, Mesa<br>
+          <a href="https://maps.google.com/?q=1940+E+Main+St+Mesa+AZ+85203" target="_blank" rel="noopener noreferrer">Google Maps</a> · <a href="https://maps.apple.com/?q=Garden+Tuscana&address=1940+E+Main+St,Mesa,AZ+85203" target="_blank" rel="noopener noreferrer">Apple Maps</a></p></div>
       </div>
-
-      <div class="travel-card">
-        <div class="icon">🚗</div>
-        <h3>Parking</h3>
-        <p>
-          Complimentary parking is available on-site at Garden Tuscana. Rideshare drop-off is also conveniently located at the main entrance.
-        </p>
+      <div class="tv-fact">
+        <span class="tv-ico" aria-hidden="true">🚗</span>
+        <div><h3>Parking</h3>
+          <p>Free on-site parking. Rideshare drop-off at the main entrance.</p></div>
       </div>
-
-      <div class="travel-card">
-        <div class="icon">🌡️</div>
-        <h3>Weather</h3>
-        <p>
-          Mesa in late March is beautiful — expect sunny skies and temps around <strong>75–80°F (24–27°C)</strong> during the day, cooling to 55–60°F (13–16°C) in the evening. A light layer is recommended for the send-off!
-        </p>
+      <div class="tv-fact">
+        <span class="tv-ico" aria-hidden="true">🌡️</span>
+        <div><h3>Weather</h3>
+          <p>Sunny, 75–80°F by day, 55–60°F at night. Bring a light layer for the send-off!</p></div>
       </div>
     </div>
 
+    <!-- Where to stay -->
     <h3 class="form-section-label">Where to Stay</h3>
-    <p style="font-size:0.88rem; color:var(--text-l); margin-bottom:1.5rem;">We recommend booking early — Mesa fills up fast in spring, especially during Cubs spring training!</p>
+    <p class="tv-intro">Late March is peak season in the Valley, so book a free-cancellation rate early. Prices below are live for the wedding weekend.</p>
 
-    <div class="hotel-list">
-
-      <p class="hotel-tier-label">⭐ Our Top Pick</p>
-
-      <div class="hotel-item hotel-item--featured">
-        <h4><a href="https://www.marriott.com/en-us/hotels/phxww-sheraton-mesa-hotel-at-wrigleyville-west/overview/" target="_blank" rel="noopener noreferrer">Sheraton Mesa Hotel at Wrigleyville West</a></h4>
-        <p>860 N Riverview, Mesa, AZ 85201 · <strong>~10 min from venue</strong></p>
-        <p style="font-size:0.83rem; color:var(--text-l); margin-top:0.3rem;">Right next to Sloan Park — Cubs spring training games happen the same weekend. A great excuse to extend your trip!</p>
-        <p class="hotel-contact"><a href="tel:+14806641221">(480) 664-1221</a></p>
-        <span class="tag">Closest · Best Value</span>
+    <div class="tv-controls">
+      <div class="tv-seg" role="group" aria-label="Which nights">
+        <button type="button" class="tv-opt is-on" data-stay="fri-sun" aria-pressed="true">Fri–Sun</button>
+        <button type="button" class="tv-opt" data-stay="sat" aria-pressed="false">Sat only</button>
+        <button type="button" class="tv-opt" data-stay="thu-sun" aria-pressed="false">Thu–Sun</button>
       </div>
-
-      <p class="hotel-tier-label">Resort & Luxury (~20–25 min)</p>
-
-      <div class="hotel-item">
-        <h4><a href="https://www.globalambassadorhotel.com/" target="_blank" rel="noopener noreferrer">The Global Ambassador</a></h4>
-        <p>4360 E Camelback Rd, Phoenix, AZ 85018 · <strong>~20 min from venue</strong></p>
-        <p style="font-size:0.83rem; color:var(--text-l); margin-top:0.3rem;">Phoenix's buzziest boutique luxury hotel — Forbes 5-star, stunning rooftop, phenomenal restaurants. A real splurge-worthy experience.</p>
-        <p class="hotel-contact"><a href="tel:+14808002211">(480) 800-2211</a></p>
-        <span class="tag">Luxury · Boutique</span>
+      <div class="tv-seg" role="group" aria-label="Sort hotels">
+        <button type="button" class="tv-opt is-on" data-sort="price" aria-pressed="true">Lowest price</button>
+        <button type="button" class="tv-opt" data-sort="near" aria-pressed="false">Closest</button>
       </div>
-
-      <div class="hotel-item">
-        <h4><a href="https://www.thephoenician.com/" target="_blank" rel="noopener noreferrer">The Phoenician, A Luxury Collection Resort</a></h4>
-        <p>6000 E Camelback Rd, Scottsdale, AZ 85251 · <strong>~25 min from venue</strong></p>
-        <p style="font-size:0.83rem; color:var(--text-l); margin-top:0.3rem;">Iconic Scottsdale resort with world-class spa, multiple pools, and sweeping Camelback Mountain views. Perfect for guests making a full weekend of it.</p>
-        <p class="hotel-contact"><a href="tel:+14809418200">(480) 941-8200</a></p>
-        <span class="tag">Iconic · Resort</span>
-      </div>
-
-      <p class="hotel-tier-label">Solid Nearby Options (~10–15 min)</p>
-
-      <div class="hotel-item">
-        <h4><a href="https://www.marriott.com/en-us/hotels/phxde-delta-hotels-phoenix-mesa/overview/" target="_blank" rel="noopener noreferrer">Delta Hotels by Marriott Phoenix Mesa</a></h4>
-        <p>200 N Centennial Way, Mesa, AZ 85201 · <strong>~10 min from venue</strong></p>
-        <p style="font-size:0.83rem; color:var(--text-l); margin-top:0.3rem;">A polished Marriott upscale property right in the heart of Mesa — solid rooms, easy parking, and minutes from the venue. A reliable pick at a fair price point.</p>
-        <p class="hotel-contact"><a href="tel:+14808988300">(480) 898-8300</a></p>
-        <span class="tag">Upscale</span>
-      </div>
-
-      <div class="hotel-item">
-        <h4><a href="https://www.marriott.com/en-us/hotels/phxme-courtyard-phoenix-mesa/overview/" target="_blank" rel="noopener noreferrer">Courtyard by Marriott Phoenix Mesa</a></h4>
-        <p>1221 S Westwood, Mesa, AZ 85210 · <strong>~10 min from venue</strong></p>
-        <p style="font-size:0.83rem; color:var(--text-l); margin-top:0.3rem;">Clean, comfortable, and consistently good — a smart choice for guests who want quality without the resort price tag. Easy freeway access makes getting around a breeze.</p>
-        <p class="hotel-contact"><a href="tel:+14804613000">(480) 461-3000</a></p>
-        <span class="tag">Mid-Range</span>
-      </div>
-
-      <p class="hotel-tier-label">More Affordable Picks (~15 min)</p>
-      <p style="font-size:0.83rem; color:var(--text-l); margin-bottom:0.75rem;">Recommended by our venue. Some of these hotels offer shuttle service, but availability varies, so please ask when you book.</p>
-
-      <div class="hotel-item">
-        <h4><a href="https://www.hilton.com/en/hotels/phxemhx-hampton-suites-phoenix-east-mesa/" target="_blank" rel="noopener noreferrer">Hampton Inn &amp; Suites Phoenix East Mesa</a></h4>
-        <p>1825 N Higley Rd, Gilbert, AZ 85234 · <strong>~15 min from venue</strong></p>
-        <p style="font-size:0.83rem; color:var(--text-l); margin-top:0.3rem;">Comfortable and easygoing, with free hot breakfast, free parking, and an outdoor pool.</p>
-        <p class="hotel-contact"><a href="tel:+14806544000">(480) 654-4000</a></p>
-        <span class="tag">Free Breakfast</span>
-      </div>
-
-      <div class="hotel-item">
-        <h4><a href="https://www.ihg.com/holidayinnexpress/hotels/us/en/gilbert/phxgt/hoteldetail" target="_blank" rel="noopener noreferrer">Holiday Inn Express &amp; Suites Phoenix East - Gilbert</a></h4>
-        <p>5285 E Baseline Rd, Gilbert, AZ 85234 · <strong>~15 min from venue</strong></p>
-        <p style="font-size:0.83rem; color:var(--text-l); margin-top:0.3rem;">A simple, reliable place to rest up, with an easy drive to the venue.</p>
-        <p class="hotel-contact"><a href="tel:+14802188000">(480) 218-8000</a></p>
-        <span class="tag">Reliable</span>
-      </div>
-
-      <div class="hotel-item">
-        <h4><a href="https://www.ihg.com/staybridge/hotels/us/en/gilbert/phxgl/hoteldetail" target="_blank" rel="noopener noreferrer">Staybridge Suites Phoenix East - Gilbert</a></h4>
-        <p>5275 E Baseline Rd, Gilbert, AZ 85234 · <strong>~15 min from venue</strong></p>
-        <p style="font-size:0.83rem; color:var(--text-l); margin-top:0.3rem;">Suite-style rooms with extra space, a nice fit for longer stays or anyone traveling with family.</p>
-        <p class="hotel-contact"><a href="tel:+14808327000">(480) 832-7000</a></p>
-        <span class="tag">Suites</span>
-      </div>
-
-      <div class="hotel-item">
-        <h4><a href="https://www.marriott.com/phxgb" target="_blank" rel="noopener noreferrer">Residence Inn Phoenix Gilbert</a></h4>
-        <p>3021 E Banner Gateway Dr, Gilbert, AZ 85234 · <strong>~15 min from venue</strong></p>
-        <p style="font-size:0.83rem; color:var(--text-l); margin-top:0.3rem;">Suite-style rooms with room to spread out, a good home base if you&#39;re staying a few nights.</p>
-        <p class="hotel-contact"><a href="tel:+14806994450">(480) 699-4450</a></p>
-        <span class="tag">Suites</span>
-      </div>
-
-      <p class="hotel-tier-label">Great for Families</p>
-
-      <div class="hotel-item">
-        <h4><a href="https://www.marriott.com/en-us/hotels/phxmx-residence-inn-phoenix-mesa-east/overview/" target="_blank" rel="noopener noreferrer">Residence Inn by Marriott Phoenix Mesa East</a></h4>
-        <p>10243 E Hampton Ave, Mesa, AZ 85209 · <strong>~15 min from venue</strong></p>
-        <p style="font-size:0.83rem; color:var(--text-l); margin-top:0.3rem;">Suite-style rooms with full kitchens — the best bet for families or anyone staying a few nights. Spread out, cook breakfast, and make it your home base for the Phoenix trip.</p>
-        <p class="hotel-contact"><a href="tel:+14803739000">(480) 373-9000</a></p>
-        <span class="tag">Suites · Family-Friendly</span>
-      </div>
-
     </div>
+    <p class="tv-meta" id="tv-meta" aria-live="polite">Average nightly price for 2 adults, before taxes &amp; fees.</p>
 
-    <iframe
-      class="map-embed"
-      src="https://maps.google.com/maps?q=1940+E+Main+St,+Mesa,+AZ+85203&z=15&output=embed"
-      allowfullscreen
-      loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade"
-      title="Venue Map"
-    ></iframe>
-    <p style="font-size:0.75rem; color:var(--text-l); margin-top:0.5rem; text-align:center; display:flex; gap:1.5rem; justify-content:center; flex-wrap:wrap;">
-      <a href="https://maps.google.com/?q=1940+E+Main+St+Mesa+AZ+85203" target="_blank" rel="noopener noreferrer" style="color:var(--sage-d);">Open in Google Maps →</a>
-      <a href="https://maps.apple.com/?q=Garden+Tuscana&address=1940+E+Main+St,Mesa,AZ+85203" target="_blank" rel="noopener noreferrer" style="color:var(--sage-d);">Open in Apple Maps →</a>
-    </p>
+    <ul class="tv-list" id="tv-list">
+      <li class="tv-hotel" data-hotel="sheraton" data-mi="5.0" data-ord="1" data-book="marriott:PHXWW">
+        <div class="tv-info">
+          <a class="tv-name" href="https://www.marriott.com/en-us/hotels/phxww-sheraton-mesa-hotel-at-wrigleyville-west/overview/" target="_blank" rel="noopener noreferrer">Sheraton Mesa at Wrigleyville West</a>
+          <p class="tv-sub"><span class="tv-pick">Our pick</span> Mesa · ~10 min · Two pools</p>
+        </div>
+        <div class="tv-price"><span class="tv-amt"></span><span class="tv-src"></span></div>
+        <div class="tv-act"><a class="tv-book" href="https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=PHXWW&amp;fromDate=03/26/2027&amp;toDate=03/28/2027&amp;numberOfRooms=1&amp;numberOfAdults=2" target="_blank" rel="noopener noreferrer">See rooms</a><a class="tv-call" href="tel:+14806641221" aria-label="Call Sheraton Mesa">Call</a></div>
+      </li>
+      <li class="tv-hotel" data-hotel="delta" data-mi="2.1" data-ord="2" data-book="marriott:PHXDE">
+        <div class="tv-info">
+          <a class="tv-name" href="https://www.marriott.com/en-us/hotels/phxde-delta-hotels-phoenix-mesa/overview/" target="_blank" rel="noopener noreferrer">Delta Hotels Phoenix Mesa</a>
+          <p class="tv-sub">Mesa · ~10 min · Upscale</p>
+        </div>
+        <div class="tv-price"><span class="tv-amt"></span><span class="tv-src"></span></div>
+        <div class="tv-act"><a class="tv-book" href="https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=PHXDE&amp;fromDate=03/26/2027&amp;toDate=03/28/2027&amp;numberOfRooms=1&amp;numberOfAdults=2" target="_blank" rel="noopener noreferrer">See rooms</a><a class="tv-call" href="tel:+14808988300" aria-label="Call Delta Hotels">Call</a></div>
+      </li>
+      <li class="tv-hotel" data-hotel="courtyard" data-mi="3.8" data-ord="3" data-book="marriott:PHXME">
+        <div class="tv-info">
+          <a class="tv-name" href="https://www.marriott.com/en-us/hotels/phxme-courtyard-phoenix-mesa/overview/" target="_blank" rel="noopener noreferrer">Courtyard Phoenix Mesa</a>
+          <p class="tv-sub">Mesa · ~10 min · Mid-range</p>
+        </div>
+        <div class="tv-price"><span class="tv-amt"></span><span class="tv-src"></span></div>
+        <div class="tv-act"><a class="tv-book" href="https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=PHXME&amp;fromDate=03/26/2027&amp;toDate=03/28/2027&amp;numberOfRooms=1&amp;numberOfAdults=2" target="_blank" rel="noopener noreferrer">See rooms</a><a class="tv-call" href="tel:+14804613000" aria-label="Call Courtyard Mesa">Call</a></div>
+      </li>
+      <li class="tv-hotel" data-hotel="hampton" data-mi="4.8" data-ord="4" data-book="hilton:PHXEMHX">
+        <div class="tv-info">
+          <a class="tv-name" href="https://www.hilton.com/en/hotels/phxemhx-hampton-suites-phoenix-east-mesa/" target="_blank" rel="noopener noreferrer">Hampton Inn &amp; Suites Phoenix East Mesa</a>
+          <p class="tv-sub"><span class="tv-venue">Venue pick</span> Gilbert · ~15 min · Free breakfast</p>
+        </div>
+        <div class="tv-price"><span class="tv-amt"></span><span class="tv-src"></span></div>
+        <div class="tv-act"><a class="tv-book" href="https://www.hilton.com/en/book/reservation/rooms/?ctyhocn=PHXEMHX&amp;arrivalDate=2027-03-26&amp;departureDate=2027-03-28&amp;room1NumAdults=2" target="_blank" rel="noopener noreferrer">See rooms</a><a class="tv-call" href="tel:+14806544000" aria-label="Call Hampton Inn">Call</a></div>
+      </li>
+      <li class="tv-hotel" data-hotel="hiex" data-mi="5.0" data-ord="5" data-book="ihg:holidayinnexpress:EX:PHXGT">
+        <div class="tv-info">
+          <a class="tv-name" href="https://www.ihg.com/holidayinnexpress/hotels/us/en/gilbert/phxgt/hoteldetail" target="_blank" rel="noopener noreferrer">Holiday Inn Express &amp; Suites Gilbert</a>
+          <p class="tv-sub"><span class="tv-venue">Venue pick</span> Gilbert · ~15 min · Free breakfast</p>
+        </div>
+        <div class="tv-price"><span class="tv-amt"></span><span class="tv-src"></span></div>
+        <div class="tv-act"><a class="tv-book" href="https://www.ihg.com/holidayinnexpress/hotels/us/en/find-hotels/select-roomrate?fromRedirect=true&amp;qSrt=sBR&amp;qSlH=PHXGT&amp;qRms=1&amp;qAdlt=2&amp;qChld=0&amp;qCiD=26&amp;qCiMy=022027&amp;qCoD=28&amp;qCoMy=022027&amp;qRtP=6CBARC&amp;qSHBrC=EX&amp;qDest=Gilbert,%20AZ,%20US" target="_blank" rel="noopener noreferrer">See rooms</a><a class="tv-call" href="tel:+14802188000" aria-label="Call Holiday Inn Express">Call</a></div>
+      </li>
+      <li class="tv-hotel" data-hotel="staybridge" data-mi="4.9" data-ord="6" data-book="ihg:staybridge:SB:PHXGL">
+        <div class="tv-info">
+          <a class="tv-name" href="https://www.ihg.com/staybridge/hotels/us/en/gilbert/phxgl/hoteldetail" target="_blank" rel="noopener noreferrer">Staybridge Suites Gilbert</a>
+          <p class="tv-sub"><span class="tv-venue">Venue pick</span> Gilbert · ~15 min · Suites · Free breakfast</p>
+        </div>
+        <div class="tv-price"><span class="tv-amt"></span><span class="tv-src"></span></div>
+        <div class="tv-act"><a class="tv-book" href="https://www.ihg.com/staybridge/hotels/us/en/find-hotels/select-roomrate?fromRedirect=true&amp;qSrt=sBR&amp;qSlH=PHXGL&amp;qRms=1&amp;qAdlt=2&amp;qChld=0&amp;qCiD=26&amp;qCiMy=022027&amp;qCoD=28&amp;qCoMy=022027&amp;qRtP=6CBARC&amp;qSHBrC=SB&amp;qDest=Gilbert,%20AZ,%20US" target="_blank" rel="noopener noreferrer">See rooms</a><a class="tv-call" href="tel:+14808327000" aria-label="Call Staybridge Suites">Call</a></div>
+      </li>
+      <li class="tv-hotel" data-hotel="ri_gilbert" data-mi="4.7" data-ord="7" data-book="marriott:PHXGB">
+        <div class="tv-info">
+          <a class="tv-name" href="https://www.marriott.com/phxgb" target="_blank" rel="noopener noreferrer">Residence Inn Phoenix Gilbert</a>
+          <p class="tv-sub"><span class="tv-venue">Venue pick</span> Gilbert · ~15 min · Suites w/ kitchen</p>
+        </div>
+        <div class="tv-price"><span class="tv-amt"></span><span class="tv-src"></span></div>
+        <div class="tv-act"><a class="tv-book" href="https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=PHXGB&amp;fromDate=03/26/2027&amp;toDate=03/28/2027&amp;numberOfRooms=1&amp;numberOfAdults=2" target="_blank" rel="noopener noreferrer">See rooms</a><a class="tv-call" href="tel:+14806994450" aria-label="Call Residence Inn Gilbert">Call</a></div>
+      </li>
+      <li class="tv-hotel" data-hotel="ri_mesaeast" data-mi="10.7" data-ord="8" data-book="marriott:PHXMX">
+        <div class="tv-info">
+          <a class="tv-name" href="https://www.marriott.com/en-us/hotels/phxmx-residence-inn-phoenix-mesa-east/overview/" target="_blank" rel="noopener noreferrer">Residence Inn Phoenix Mesa East</a>
+          <p class="tv-sub">Mesa · ~15 min · Suites w/ kitchen · Family-friendly</p>
+        </div>
+        <div class="tv-price"><span class="tv-amt"></span><span class="tv-src"></span></div>
+        <div class="tv-act"><a class="tv-book" href="https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=PHXMX&amp;fromDate=03/26/2027&amp;toDate=03/28/2027&amp;numberOfRooms=1&amp;numberOfAdults=2" target="_blank" rel="noopener noreferrer">See rooms</a><a class="tv-call" href="tel:+14803739000" aria-label="Call Residence Inn Mesa East">Call</a></div>
+      </li>
+      <li class="tv-hotel" data-hotel="phoenician" data-mi="11.0" data-ord="9" data-book="marriott:PHXLC">
+        <div class="tv-info">
+          <a class="tv-name" href="https://www.thephoenician.com/" target="_blank" rel="noopener noreferrer">The Phoenician</a>
+          <p class="tv-sub">Scottsdale · ~25 min · Luxury resort &amp; spa</p>
+        </div>
+        <div class="tv-price"><span class="tv-amt"></span><span class="tv-src"></span></div>
+        <div class="tv-act"><a class="tv-book" href="https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=PHXLC&amp;fromDate=03/26/2027&amp;toDate=03/28/2027&amp;numberOfRooms=1&amp;numberOfAdults=2" target="_blank" rel="noopener noreferrer">See rooms</a><a class="tv-call" href="tel:+14809418200" aria-label="Call The Phoenician">Call</a></div>
+      </li>
+      <li class="tv-hotel" data-hotel="globalamb" data-mi="13.0" data-ord="10">
+        <div class="tv-info">
+          <a class="tv-name" href="https://www.globalambassadorhotel.com/" target="_blank" rel="noopener noreferrer">The Global Ambassador</a>
+          <p class="tv-sub">Phoenix · ~20 min · Luxury boutique</p>
+        </div>
+        <div class="tv-price"><span class="tv-amt"></span><span class="tv-src"></span></div>
+        <div class="tv-act"><a class="tv-book" href="https://www.globalambassadorhotel.com/" target="_blank" rel="noopener noreferrer">Hotel site</a><a class="tv-call" href="tel:+14808002211" aria-label="Call The Global Ambassador">Call</a></div>
+      </li>
+    </ul>
+
+    <details class="tv-more">
+      <summary>Ways to save on your stay</summary>
+      <ul>
+        <li>Book a <strong>free-cancellation</strong> rate now, then check back here. If the price drops, rebook and cancel the first one.</li>
+        <li>Gilbert hotels (~15 min away) usually cost less than Scottsdale or Phoenix.</li>
+        <li>Suites at Staybridge and Residence Inn sleep 4+, so sharing with family can cut the cost.</li>
+        <li>The price shown is the lowest we found across booking sites. "See rooms" opens the hotel's own site, which can be a little higher but is usually easier to change or cancel.</li>
+        <li>Our venue recommends the "Venue pick" hotels. Some offer a shuttle, so ask when you book.</li>
+      </ul>
+    </details>
+
+    <details class="tv-more" id="tv-map">
+      <summary>Venue map</summary>
+      <iframe class="map-embed" data-src="https://maps.google.com/maps?q=1940+E+Main+St,+Mesa,+AZ+85203&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Venue Map" allowfullscreen></iframe>
+    </details>
 
     <div class="next-step">
       <a href="#" class="btn-primary" onclick="showSection('rsvp'); return false;">RSVP Now →</a>
@@ -2965,5 +3102,147 @@
   }
 </script>
 
+<script>
+  // ================================================================
+  // TRAVEL — live hotel prices (self-contained; touches only #travel)
+  // Data: data/hotel-rates.json, refreshed every 6h by a GitHub Action.
+  // If the file is missing or stale, the list still works (no prices).
+  // ================================================================
+  (function initHotelPrices() {
+    var root = document.getElementById('travel');
+    var list = document.getElementById('tv-list');
+    var meta = document.getElementById('tv-meta');
+    if (!root || !list) return;
+
+    var STAYS = {
+      'fri-sun': ['2027-03-26', '2027-03-28'],
+      'sat':     ['2027-03-27', '2027-03-28'],
+      'thu-sun': ['2027-03-25', '2027-03-28']
+    };
+    var STALE_MS = 72 * 3600 * 1000;   // hide prices older than 3 days
+    var state = { stay: 'fri-sun', sort: 'price' };
+    var data = null;
+    var items = Array.prototype.slice.call(list.querySelectorAll('.tv-hotel'));
+
+    function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+    function bookUrl(spec, ci, co) {
+      if (!spec) return null;
+      var p = spec.split(':');
+      var a = ci.split('-'), b = co.split('-');
+      if (p[0] === 'marriott') {
+        return 'https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=' + p[1] +
+          '&fromDate=' + a[1] + '/' + a[2] + '/' + a[0] + '&toDate=' + b[1] + '/' + b[2] + '/' + b[0] +
+          '&numberOfRooms=1&numberOfAdults=2';
+      }
+      if (p[0] === 'hilton') {
+        return 'https://www.hilton.com/en/book/reservation/rooms/?ctyhocn=' + p[1] +
+          '&arrivalDate=' + ci + '&departureDate=' + co + '&room1NumAdults=2';
+      }
+      if (p[0] === 'ihg') {
+        // IHG months are zero-based (March = 02)
+        return 'https://www.ihg.com/' + p[1] + '/hotels/us/en/find-hotels/select-roomrate?fromRedirect=true&qSrt=sBR' +
+          '&qSlH=' + p[3] + '&qRms=1&qAdlt=2&qChld=0' +
+          '&qCiD=' + a[2] + '&qCiMy=' + pad(+a[1] - 1) + a[0] +
+          '&qCoD=' + b[2] + '&qCoMy=' + pad(+b[1] - 1) + b[0] +
+          '&qRtP=6CBARC&qSHBrC=' + p[2] + '&qDest=Gilbert,%20AZ,%20US';
+      }
+      return null;
+    }
+
+    function ago(iso) {
+      var ms = Date.now() - Date.parse(iso);
+      if (!(ms >= 0)) return '';
+      var h = Math.round(ms / 3600000);
+      if (h < 1) return 'Updated just now';
+      if (h < 24) return 'Updated ' + h + ' hr' + (h === 1 ? '' : 's') + ' ago';
+      var d = Math.round(h / 24);
+      return 'Updated ' + d + ' day' + (d === 1 ? '' : 's') + ' ago';
+    }
+
+    function fresh() {
+      return data && data.updated && (Date.now() - Date.parse(data.updated) < STALE_MS);
+    }
+
+    function rateFor(id) {
+      if (!fresh()) return null;
+      var s = data.stays && data.stays[state.stay];
+      return (s && s.hotels && s.hotels[id]) || null;
+    }
+
+    function render() {
+      var dates = STAYS[state.stay];
+      items.forEach(function(li) {
+        var r = rateFor(li.getAttribute('data-hotel'));
+        var amt = li.querySelector('.tv-amt');
+        var src = li.querySelector('.tv-src');
+        if (r && r.low) {
+          amt.innerHTML = '$' + r.low + '<small>/night</small>';
+          if (r.direct && r.direct > r.low) {
+            src.textContent = 'on ' + r.lowSite + ' · hotel site $' + r.direct;
+          } else {
+            src.textContent = r.direct ? 'hotel site price' : 'on ' + r.lowSite;
+          }
+        } else {
+          amt.textContent = '';
+          src.textContent = data ? 'Tap See rooms for price' : '';
+        }
+        var url = bookUrl(li.getAttribute('data-book'), dates[0], dates[1]);
+        if (url) li.querySelector('.tv-book').href = url;
+      });
+
+      var sorted = items.slice().sort(function(x, y) {
+        if (state.sort === 'near') {
+          return parseFloat(x.getAttribute('data-mi')) - parseFloat(y.getAttribute('data-mi'));
+        }
+        var rx = rateFor(x.getAttribute('data-hotel')), ry = rateFor(y.getAttribute('data-hotel'));
+        var px = rx && rx.low ? rx.low : Infinity, py = ry && ry.low ? ry.low : Infinity;
+        if (px !== py) return px - py;
+        return (+x.getAttribute('data-ord')) - (+y.getAttribute('data-ord'));
+      });
+      sorted.forEach(function(li) { list.appendChild(li); });
+
+      if (meta) {
+        var base = 'Avg nightly price for 2 adults, before taxes & fees.';
+        if (fresh()) meta.textContent = ago(data.updated) + ' · ' + base;
+        else if (data) meta.textContent = 'Live prices are updating. Tap See rooms for current rates.';
+        else meta.textContent = base;
+      }
+    }
+
+    // Segmented buttons (nights + sort)
+    Array.prototype.forEach.call(root.querySelectorAll('.tv-seg'), function(seg) {
+      seg.addEventListener('click', function(e) {
+        var btn = e.target.closest ? e.target.closest('.tv-opt') : null;
+        if (!btn) return;
+        Array.prototype.forEach.call(seg.querySelectorAll('.tv-opt'), function(b) {
+          var on = b === btn;
+          b.classList.toggle('is-on', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        if (btn.hasAttribute('data-stay')) state.stay = btn.getAttribute('data-stay');
+        if (btn.hasAttribute('data-sort')) state.sort = btn.getAttribute('data-sort');
+        render();
+      });
+    });
+
+    // Map only loads when someone opens it (saves ~1MB on phones)
+    var mapBox = document.getElementById('tv-map');
+    if (mapBox) {
+      mapBox.addEventListener('toggle', function() {
+        var f = mapBox.querySelector('iframe[data-src]');
+        if (mapBox.open && f && !f.getAttribute('src')) f.setAttribute('src', f.getAttribute('data-src'));
+      });
+    }
+
+    render();
+    try {
+      fetch('data/hotel-rates.json', { cache: 'no-cache' })
+        .then(function(r) { return r.ok ? r.json() : null; })
+        .then(function(j) { if (j && j.stays) { data = j; render(); } })
+        .catch(function() { /* offline or missing file: list still works */ });
+    } catch (e) { /* very old browser: list still works */ }
+  })();
+</script>
 </body>
 </html>
