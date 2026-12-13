@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:27:05+00:00",
+ "updated": "2026-12-13T21:37:18+00:00",
  "currency": "USD",
  "note": "Avg nightly rate, 2 adults, before taxes/fees",
  "source": "Xotelo / TripAdvisor partners",
@@ -13,77 +13,77 @@
      "lowSite": "Sheraton.com",
      "direct": 289,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "globalamb": {
      "low": 1191,
      "lowSite": "Preferred Hotels",
      "direct": 1191,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "phoenician": {
      "low": 1080,
      "lowSite": "LuxuryCollection",
      "direct": 1080,
-     "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "sites": 4,
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "delta": {
      "low": 207,
      "lowSite": "Vio.com",
-     "direct": 304,
+     "direct": 313,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "courtyard": {
      "low": 371,
      "lowSite": "Courtyard",
      "direct": 371,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "hampton": {
-     "low": 173,
+     "low": 171,
      "lowSite": "Booking.com",
-     "direct": 173,
-     "sites": 4,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "direct": 171,
+     "sites": 5,
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "hiex": {
-     "low": 177,
+     "low": 171,
      "lowSite": "Vio.com",
      "direct": 186,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "staybridge": {
-     "low": 249,
-     "lowSite": "Vio.com",
-     "direct": 270,
+     "low": 265,
+     "lowSite": "Booking.com",
+     "direct": 272,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "ri_gilbert": {
      "low": 296,
      "lowSite": "Trip.com",
      "direct": 341,
-     "sites": 4,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "sites": 5,
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "ri_mesaeast": {
      "low": 331,
      "lowSite": "Residence Inn",
      "direct": 331,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "bw_gilbert": {
-     "low": 154,
+     "low": 156,
      "lowSite": "Vio.com",
      "direct": null,
      "sites": 1,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     }
    }
   },
@@ -95,78 +95,78 @@
      "low": 246,
      "lowSite": "Sheraton.com",
      "direct": 246,
-     "sites": 4,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "sites": 5,
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "globalamb": {
      "low": 1120,
      "lowSite": "Vio.com",
-     "direct": 1191,
-     "sites": 6,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "direct": null,
+     "sites": 5,
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "phoenician": {
      "low": 979,
      "lowSite": "Trip.com",
      "direct": 1080,
-     "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "sites": 4,
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "delta": {
      "low": 210,
      "lowSite": "Vio.com",
      "direct": 294,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "courtyard": {
      "low": 371,
      "lowSite": "Courtyard",
      "direct": 371,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "hampton": {
      "low": 169,
      "lowSite": "Booking.com",
      "direct": 169,
-     "sites": 4,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "sites": 5,
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "hiex": {
-     "low": 179,
-     "lowSite": "Booking.com",
+     "low": 176,
+     "lowSite": "Vio.com",
      "direct": 186,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "staybridge": {
-     "low": 234,
+     "low": 238,
      "lowSite": "Vio.com",
-     "direct": 246,
+     "direct": 250,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "ri_gilbert": {
      "low": 251,
      "lowSite": "Trip.com",
      "direct": 341,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "ri_mesaeast": {
      "low": 314,
      "lowSite": "Residence Inn",
      "direct": 314,
-     "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "sites": 4,
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "bw_gilbert": {
-     "low": 154,
+     "low": 156,
      "lowSite": "Vio.com",
      "direct": null,
      "sites": 1,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     }
    }
   },
@@ -176,80 +176,80 @@
    "hotels": {
     "sheraton": {
      "low": 263,
-     "lowSite": "Sheraton.com",
-     "direct": 263,
-     "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "lowSite": "Trip.com",
+     "direct": 271,
+     "sites": 4,
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "globalamb": {
      "low": 1071,
      "lowSite": "Preferred Hotels",
      "direct": 1191,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "phoenician": {
      "low": 1080,
      "lowSite": "LuxuryCollection",
      "direct": 1080,
-     "sites": 4,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "sites": 5,
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "delta": {
-     "low": 208,
+     "low": 207,
      "lowSite": "Vio.com",
-     "direct": 291,
+     "direct": 297,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "courtyard": {
      "low": 339,
      "lowSite": "Courtyard",
      "direct": 339,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "hampton": {
-     "low": 211,
+     "low": 210,
      "lowSite": "Booking.com",
-     "direct": 211,
+     "direct": 210,
      "sites": 4,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "hiex": {
      "low": 175,
      "lowSite": "Vio.com",
      "direct": 190,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "staybridge": {
-     "low": 250,
+     "low": 257,
      "lowSite": "Vio.com",
-     "direct": 274,
+     "direct": 277,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "ri_gilbert": {
      "low": 311,
      "lowSite": "Trip.com",
      "direct": 341,
-     "sites": 4,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "sites": 5,
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "ri_mesaeast": {
      "low": 314,
-     "lowSite": "Residence Inn",
-     "direct": 314,
+     "lowSite": "Trip.com",
+     "direct": 320,
      "sites": 5,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     },
     "bw_gilbert": {
-     "low": 151,
+     "low": 152,
      "lowSite": "Vio.com",
      "direct": null,
      "sites": 1,
-     "asOf": "2026-12-13T04:27:05+00:00"
+     "asOf": "2026-12-13T21:37:18+00:00"
     }
    }
   }
